@@ -46,5 +46,9 @@
   "homepage": "https://help.reviewit.gr",
   "bugs": {
     "url": "https://github.com/Reviewit-GR/reviewit-help/issues"
+  },
+  "overrides": {
+    "domutils": "^4.1.2",
+    "css-what": "^8.1.0"
   }
 }
