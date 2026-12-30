@@ -3,7 +3,7 @@ title: Inviting customers to review
 description: How Reviewit sends your customers an email inviting them to write a review, and which rules apply.
 ---
 
-An invitation is an email that we send, on behalf of your business, to your customer. It has a «Write a review» button. Anyone who writes a review from that email appears as a verified buyer.
+An invitation is an email that we send, on behalf of your business, to your customer. It has a «Write a review» button. A review written from that email is labelled “By invitation” (Μέσω πρόσκλησης). Invite all your customers, not only the happy ones.
 
 The Reviewit site is in Greek, so the names of its pages and buttons are given in English with the Greek in brackets.
 
